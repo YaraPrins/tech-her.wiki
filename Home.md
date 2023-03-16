@@ -1,9 +1,7 @@
-👋
+![Voorblad Project Tech](https://github.com/YaraPrins/blok-tech/blob/4b3bc2c07714067fb43423c0f4bf11897b664599/Assets/img/Custom%20Size%20%E2%80%93%202.png)
 
-This is an example wiki for blok tech. This is **not a template** but more of a blueprint. It will get you up and running quickly with the minimum requirements for your documentation but don't take it _as is_. Add more topics and pages once you get going.
+# Welkom
 
-We highly recommend you [clone this wiki](https://docs.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages#adding-or-editing-wiki-pages-locally) to your local machine with and write markdown with the comfort of your code editor instead of editing straight in the browser.
+Dit is een Wiki voor Blok Tech, van de opleiding Communication & Multimedia Design, gegeven aan de Hogeschool van Amsterdam. Dit blok wordt gegeven in het tweede jaar van de opleiding, en is gericht op het verbreden en verbeteren van de kennis op het gebied van Front-End Development en Back-End Development, en hoe je deze met elkaar kan combineren tot een werkend product.
 
-You can edit the `_Sidebar.md_` file to create a custom table of contents. You can update your personal information in the `_Footer.md_`.
-
-> Make sure you also edit the paths to the corrent page in your _Sidebar component
+Deze wiki is gemaakt door Yara Prins en zij zal al haar onderzoek, bevindingen, gemaakte opdrachten, iteraties en haar leermomenten hier opslaan.
